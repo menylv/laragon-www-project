@@ -1,9 +1,9 @@
-<?php include 'header.php'; ?>
+<?php include __DIR__ . '/header.php'; ?>
 
 <div class="container-fluid p-0 min-vh-100">
     <div class="row g-0 min-vh-100">
 
-        <?php include 'sidebar.php'; ?>
+<?php include __DIR__ . '/sidebar.php'; ?>
 
         <div class="col bg-light">
             <!-- Main content -->
@@ -24,4 +24,4 @@
     </div>
 </div>
 
-<?php include 'footer.php'; ?>
+<?php include __DIR__ . '/footer.php'; ?>

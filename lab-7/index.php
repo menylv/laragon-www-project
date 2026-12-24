@@ -1,9 +1,12 @@
 
 <?php
 
-require_once 'core/controller.php';
-require_once 'core/database.php';
-require_once 'core/identifier.php';
+ini_set('display_errors', 1);
+error_reporting(E_ALL);
+
+require_once __DIR__ . '/core/controller.php';
+require_once __DIR__ . '/core/database.php';
+require_once __DIR__ . '/core/identifier.php';
 
 if (isset($_GET['url']))
     $url = explode('/', rtrim($_GET['url'], '/'));
