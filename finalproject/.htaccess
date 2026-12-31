@@ -1,0 +1,10 @@
+RewriteEngine On
+RewriteBase /users/a223717/finalproject/
+
+RewriteRule ^(views|controllers|models|core)(/|$) - [F,L,NC]
+RewriteRule ^layout\.php$ - [F,L,NC]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]

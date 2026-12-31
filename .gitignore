@@ -1,2 +1,7 @@
-
+**/core/database.php
+**/core/turnstile.php
+**/core/gemini.php
+**/.env
+*.zip
+*.sql
 lab-8/config.php
